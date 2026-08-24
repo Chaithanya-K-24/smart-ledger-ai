@@ -1,0 +1,123 @@
+[
+  {
+    "id": "mem_001",
+    "firstName": "John",
+    "lastName": "Kumar",
+    "email": "john@example.com",
+    "phone": "9000000001",
+    "memberId": "M-1001",
+    "pendingAmount": 12500,
+    "amcStatus": "overdue",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_002",
+    "firstName": "Ravi",
+    "lastName": "Teja",
+    "email": "ravi@example.com",
+    "phone": "9000000002",
+    "memberId": "M-1002",
+    "pendingAmount": 5000,
+    "amcStatus": "active",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_003",
+    "firstName": "Anjali",
+    "lastName": "Sharma",
+    "email": "anjali@example.com",
+    "phone": "9000000003",
+    "memberId": "M-1003",
+    "pendingAmount": 2000,
+    "amcStatus": "active",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_004",
+    "firstName": "Kiran",
+    "lastName": "Reddy",
+    "email": "kiran@example.com",
+    "phone": "9000000004",
+    "memberId": "M-1004",
+    "pendingAmount": 15000,
+    "amcStatus": "overdue",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_005",
+    "firstName": "Sneha",
+    "lastName": "Patel",
+    "email": "sneha@example.com",
+    "phone": "9000000005",
+    "memberId": "M-1005",
+    "pendingAmount": 0,
+    "amcStatus": "active",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_006",
+    "firstName": "Arjun",
+    "lastName": "Das",
+    "email": "arjun@example.com",
+    "phone": "9000000006",
+    "memberId": "M-1006",
+    "pendingAmount": 3000,
+    "amcStatus": "active",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_007",
+    "firstName": "Meera",
+    "lastName": "Iyer",
+    "email": "meera@example.com",
+    "phone": "9000000007",
+    "memberId": "M-1007",
+    "pendingAmount": 22000,
+    "amcStatus": "overdue",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_008",
+    "firstName": "Rahul",
+    "lastName": "Singh",
+    "email": "rahul@example.com",
+    "phone": "9000000008",
+    "memberId": "M-1008",
+    "pendingAmount": 1000,
+    "amcStatus": "active",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_009",
+    "firstName": "Pooja",
+    "lastName": "Nair",
+    "email": "pooja@example.com",
+    "phone": "9000000009",
+    "memberId": "M-1009",
+    "pendingAmount": 8000,
+    "amcStatus": "active",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  },
+  {
+    "id": "mem_010",
+    "firstName": "Vikram",
+    "lastName": "Joshi",
+    "email": "vikram@example.com",
+    "phone": "9000000010",
+    "memberId": "M-1010",
+    "pendingAmount": 18000,
+    "amcStatus": "overdue",
+    "clubId": "club_001",
+    "staffId": "staff_001"
+  }
+]
+

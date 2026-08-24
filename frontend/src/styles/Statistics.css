@@ -1,0 +1,420 @@
+/* =========================================================
+   SMART LEDGER AI - STATISTICS PAGE
+========================================================= */
+
+.statistics-page {
+
+    margin-left: 280px;
+
+    min-height: 100vh;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        180deg,
+        #f8f9ff 0%,
+        #eef2ff 100%
+    );
+
+    overflow-x: hidden;
+
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.statistics-header {
+
+    background: linear-gradient(
+        135deg,
+        #5b4df5,
+        #7c3aed
+    );
+
+    border-radius: 24px;
+
+    padding: 40px;
+
+    margin-bottom: 35px;
+
+    color: #ffffff;
+
+    box-shadow:
+        0 18px 40px rgba(91,77,245,.18);
+
+}
+
+.header-badge {
+
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,.18);
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 18px;
+
+}
+
+.statistics-header h1 {
+
+    font-size: 46px;
+
+    font-weight: 800;
+
+    margin-bottom: 15px;
+
+}
+
+.statistics-header p {
+
+    max-width: 650px;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    opacity: .95;
+
+}
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.loading-box {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    height: 70vh;
+
+}
+
+.loader {
+
+    width: 60px;
+
+    height: 60px;
+
+    border-radius: 50%;
+
+    border: 6px solid #dbe4ff;
+
+    border-top: 6px solid #5b4df5;
+
+    animation: spin 1s linear infinite;
+
+    margin-bottom: 20px;
+
+}
+
+.loading-box h2 {
+
+    color: #4338ca;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+}
+
+@keyframes spin {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.chart-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 28px;
+
+}
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.chart-card {
+
+    background: #ffffff;
+
+    border-radius: 22px;
+
+    padding: 28px;
+
+    border: 1px solid #edf0ff;
+
+    box-shadow:
+
+        0 12px 30px rgba(91,77,245,.08);
+
+    transition: .3s;
+
+}
+
+.chart-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+
+        0 20px 35px rgba(91,77,245,.15);
+
+}
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.card-top {
+
+    margin-bottom: 25px;
+
+}
+
+.card-top h3 {
+
+    color: #1e293b;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    margin-bottom: 8px;
+
+}
+
+.card-top span {
+
+    color: #64748b;
+
+    font-size: 15px;
+
+}
+
+/* =========================================================
+   CHARTS
+========================================================= */
+
+.chart-container {
+
+    width: 100%;
+
+    height: 420px;
+
+}
+
+.chart-container canvas {
+
+    width: 100% !important;
+
+    height: 100% !important;
+
+}
+
+/* =========================================================
+   PIE CHART
+========================================================= */
+
+.pie-box {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+.pie-box canvas {
+
+    max-width: 340px !important;
+
+    max-height: 340px !important;
+
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #eef2ff;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #7c3aed;
+
+    border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #5b4df5;
+
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .chart-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .statistics-page {
+
+        margin-left: 0;
+
+        padding: 25px;
+
+    }
+
+    .statistics-header {
+
+        padding: 30px;
+
+    }
+
+    .statistics-header h1 {
+
+        font-size: 38px;
+
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .statistics-page {
+
+        padding: 18px;
+
+    }
+
+    .statistics-header {
+
+        padding: 25px;
+
+    }
+
+    .statistics-header h1 {
+
+        font-size: 32px;
+
+    }
+
+    .statistics-header p {
+
+        font-size: 15px;
+
+    }
+
+    .card-top h3 {
+
+        font-size: 24px;
+
+    }
+
+    .chart-container {
+
+        height: 320px;
+
+    }
+
+    .pie-box canvas {
+
+        max-width: 250px !important;
+
+        max-height: 250px !important;
+
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .statistics-header {
+
+        border-radius: 18px;
+
+        padding: 20px;
+
+    }
+
+    .statistics-header h1 {
+
+        font-size: 28px;
+
+    }
+
+    .chart-card {
+
+        padding: 20px;
+
+        border-radius: 18px;
+
+    }
+
+    .card-top h3 {
+
+        font-size: 20px;
+
+    }
+
+    .chart-container {
+
+        height: 280px;
+
+    }
+
+}

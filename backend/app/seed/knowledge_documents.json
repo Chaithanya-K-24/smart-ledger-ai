@@ -1,0 +1,107 @@
+[
+  {
+    "id": "kd_001",
+    "clubId": "club_001",
+    "title": "Payment Status - Partial",
+    "category": "payment",
+    "content": "paymentStatus partial means the member has paid only a portion of the expected amount. The remaining amount is stored in balanceAmount or pendingAmount."
+  },
+  {
+    "id": "kd_002",
+    "clubId": "club_001",
+    "title": "Payment Status - Completed",
+    "category": "payment",
+    "content": "paymentStatus completed means the member has paid the full amount successfully and there is no pending balance for that transaction."
+  },
+  {
+    "id": "kd_003",
+    "clubId": "club_001",
+    "title": "Received Amount",
+    "category": "finance",
+    "content": "receivedAmount represents the amount successfully collected from a member during a payment transaction."
+  },
+  {
+    "id": "kd_004",
+    "clubId": "club_001",
+    "title": "Pending Amount",
+    "category": "finance",
+    "content": "pendingAmount is the unpaid amount that still needs to be collected from the member."
+  },
+  {
+    "id": "kd_005",
+    "clubId": "club_001",
+    "title": "Balance Amount",
+    "category": "finance",
+    "content": "balanceAmount is the remaining amount after subtracting receivedAmount from the total expected payment."
+  },
+  {
+    "id": "kd_006",
+    "clubId": "club_001",
+    "title": "AMC Meaning",
+    "category": "amc",
+    "content": "AMC stands for Annual Maintenance Charge which members pay every year to continue club services."
+  },
+  {
+    "id": "kd_007",
+    "clubId": "club_001",
+    "title": "AMC Active Status",
+    "category": "amc",
+    "content": "AMC status active means the member has completed AMC payment and can access all available services."
+  },
+  {
+    "id": "kd_008",
+    "clubId": "club_001",
+    "title": "AMC Overdue Status",
+    "category": "amc",
+    "content": "AMC status overdue means the AMC payment has not been completed before the due date."
+  },
+  {
+    "id": "kd_009",
+    "clubId": "club_001",
+    "title": "Member Information",
+    "category": "member",
+    "content": "Each member record contains memberId, firstName, lastName, phoneNumber, email, AMC status and payment details."
+  },
+  {
+    "id": "kd_010",
+    "clubId": "club_001",
+    "title": "Transaction History",
+    "category": "transaction",
+    "content": "Transaction history stores payment date, received amount, payment status, balance amount and member details."
+  },
+  {
+    "id": "kd_011",
+    "clubId": "club_001",
+    "title": "Latest Transaction",
+    "category": "transaction",
+    "content": "Latest transaction refers to the most recent payment record sorted by transaction date."
+  },
+  {
+    "id": "kd_012",
+    "clubId": "club_001",
+    "title": "Pending Members",
+    "category": "finance",
+    "content": "Members with pendingAmount greater than zero are considered pending payment members."
+  },
+  {
+    "id": "kd_013",
+    "clubId": "club_001",
+    "title": "Partial Payments",
+    "category": "finance",
+    "content": "Partial payments allow members to pay dues in multiple installments while the remaining amount stays pending."
+  },
+  {
+    "id": "kd_014",
+    "clubId": "club_001",
+    "title": "UPI Payment",
+    "category": "payment",
+    "content": "UPI payments are reflected immediately in transaction history after successful confirmation."
+  },
+  {
+    "id": "kd_015",
+    "clubId": "club_001",
+    "title": "Cash Payment",
+    "category": "payment",
+    "content": "Cash payments require staff verification and receipt generation before they are marked completed."
+  }
+]
